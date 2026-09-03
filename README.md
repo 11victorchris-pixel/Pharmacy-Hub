@@ -1,32 +1,15 @@
-# Pharmacy Hub
+# Pharm Hub Web Edition
 
-A frontend-first Pharmacy Student Hub prototype built with semantic HTML, CSS, vanilla JavaScript, Bootstrap 5, and sample pharmacy education content.
+Welcome to **Pharm Hub Web** — a high-performance single-page web replica of the entire Pharm Hub Android application.
 
-## Prerequisites
+## Overview
+This folder contains the complete web build replicating all screens, tools, calculators, academic curricula, practice modules, and student features of Pharm Hub.
 
-- A modern web browser
-- Optional: a local static file server
+### File Structure:
+- `index.html` - Complete interactive single-page application with responsive layout, light/dark mode, and localStorage persistence.
+- `app.js` - Application state machine, routing, interactive calculators, study games, quiz engine, AI tutor simulator, and data storage.
+- `styles.css` - Material 3 inspired stylesheet matching the Pharm Hub Emerald Green & Study Yellow theme.
+- `manifest.json` - PWA web manifest for desktop & mobile browser installation.
 
-No backend, package installation, database, or API key is required.
-
-## Preview
-
-Open `index.html` directly in a browser, or serve the folder with any static server. For example, with Python installed:
-
-```powershell
-python -m http.server 8000
-```
-
-Then visit `http://localhost:8000`.
-
-## Development
-
-Edit `index.html`, `styles.css`, and `app.js`, then refresh the browser. Bootstrap 5 and the Google Fonts are loaded from their public CDNs.
-
-## Build and tests
-
-This is a static prototype and has no configured bundler, formatter, linter, or test runner. Use the browser console and VS Code diagnostics for local checks. Node.js was not available in the original development environment, so no JavaScript CLI syntax command is required to preview the site.
-
-## Prototype boundary
-
-Search, filters, quiz navigation, planner task completion, chat messages, dialogs, and form states run locally in the browser. Authentication, persistence, AI responses, community posting, downloads, and external opportunity verification require future services.
+## How to Run:
+Open `index.html` in any web browser.

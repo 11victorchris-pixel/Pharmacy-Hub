@@ -1,0 +1,16 @@
+{
+  "name": "Pharm Hub Web",
+  "short_name": "Pharm Hub",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#F8FAF8",
+  "theme_color": "#15803D",
+  "description": "Digital Pharmacy Education Platform & Academic Study Companion",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    }
+  ]
+}
